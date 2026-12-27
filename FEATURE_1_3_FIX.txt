@@ -1,0 +1,7 @@
+Feature 1 + Feature 3 fix
+
+When a medicine is not found in the MediAssist catalogue, the "Start Emergency Coordination" button now keeps the user on Medicine Search instead of navigating directly to Blood Requests.
+
+It opens an Emergency Healthcare Coordination panel for the searched medicine. From there the user can choose Urgent/Critical and coordinate an expanded pharmacy-resource search.
+
+The Blood / Emergency Request button remains available separately when the user explicitly needs a blood/emergency request.

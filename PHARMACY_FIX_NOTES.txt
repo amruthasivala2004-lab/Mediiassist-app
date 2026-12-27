@@ -1,0 +1,17 @@
+Pharmacy page blank-screen fix (2026-08-25)
+
+Fixed the pharmacy page runtime error caused by missing filterByKeyword and escapeHtml helper functions.
+
+Symptoms fixed:
+- PharmacyFinder route rendered a blank page because filterByKeyword was referenced during render but was never defined.
+- The map popup code also referenced escapeHtml without a definition.
+
+Changes:
+- Added a safe pharmacy name/address keyword filter.
+- Added HTML escaping for OpenStreetMap popup content.
+- Preserved the existing live GPS + OpenStreetMap pharmacy lookup, radius filters, stock, alternatives, map, and directions behavior.
+
+Run from project/:
+  npm install
+  cd server && npm install && cd ..
+  npm run dev

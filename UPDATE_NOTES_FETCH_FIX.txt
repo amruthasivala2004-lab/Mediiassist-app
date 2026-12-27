@@ -1,0 +1,1 @@
+FETCH FIX: PharmacyFinder now uses the same backend /api/live-pharmacies proxy as MedicineSearch instead of calling Overpass directly from the browser. This removes the browser CORS/direct-fetch failure. All previous features are preserved.

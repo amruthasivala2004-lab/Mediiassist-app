@@ -1,0 +1,28 @@
+MEDIASSIST HEALTHCARE SEARCH RESILIENCE UPDATE
+
+Changes in this update:
+1. Expanded OpenStreetMap healthcare tags searched by /api/nearby-doctors.
+2. Increased the Overpass query timeout and retained the existing three-provider fallback sequence.
+3. Added a local JSON cache of real facilities returned by successful OpenStreetMap searches.
+4. If all live providers fail, the API can return recent cached results (up to 30 days old and within 30 km of the requested location), clearly marked as cached.
+5. Added the same 30-day, 20-km cached fallback for live pharmacy map listings.
+6. The Healthcare Assistant now distinguishes live and cached results and offers a Google Maps search fallback when no live or cached listings are available.
+6. Added retry access in the Healthcare Assistant.
+7. Updated the medicine dataset database default in server/.env.example to `drugblood`, matching the project's configured data setup.
+
+SETUP
+- Copy server/.env.example to server/.env.
+- Confirm MONGODB_URI points to your MongoDB instance.
+- Confirm MEDICINE_DATABASE is the database containing the imported medicine dataset (currently set to drugblood).
+- Confirm MEDICINE_COLLECTION matches the actual collection name (currently Medicines).
+- Set a private JWT_SECRET for your own machine/deployment.
+- Install root dependencies with `npm install`.
+- Start the app with `npm run dev` (starts the API and Vite frontend together).
+
+IMPORTANT LIMITATIONS
+- Healthcare facilities are sourced from OpenStreetMap/Overpass. Results depend on mapping completeness and third-party service availability.
+- The cache starts empty and is populated only after a successful live search. It cannot guarantee results on the first-ever search during an outage.
+- Cached results are visibly labelled and must be verified before travel.
+- Google Maps fallback opens an external search; it is not a verified MediAssist result.
+- Pharmacy availability/stock is not verified by OpenStreetMap. The pharmacy page's sample stock figures are now explicitly labelled as demo simulation data.
+- This update was syntax-checked on the server. A full npm build/typecheck requires installing the project's dependencies on the target computer.

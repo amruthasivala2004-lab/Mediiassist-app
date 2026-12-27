@@ -1,0 +1,10 @@
+Healthcare Assistant hospital-search fix
+
+Problem:
+The previous specialty-specific Overpass query sent many regex/tag searches in one request. This was expensive and frequently timed out, especially for PCOD/gynecology and other specialties.
+
+Fix:
+The backend now makes one lightweight nearby hospital/clinic/doctor query, then ranks and filters the returned OSM data locally by specialty tags, description, and facility name. This is faster and avoids the previous timeout-heavy query.
+
+Important limitation:
+OpenStreetMap does not consistently record specialist information. A specialist result is returned only when the mapped facility contains matching specialty information. MediAssist does not invent specialist availability or doctor names.

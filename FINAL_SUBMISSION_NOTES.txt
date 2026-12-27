@@ -1,0 +1,24 @@
+MediAssist - Final Feature Integration
+======================================
+
+Integrated features for BOTH medicine and blood workflows:
+
+1. Healthcare Resource Failure & Emergency Recovery
+   - Medicine: failed nearby stock search -> expanded pharmacy recovery search.
+   - Blood: insufficient/no donor response -> expanded donor recovery search and additional donor notifications.
+
+2. Fulfilment Optimization
+   - Medicine: fulfilment percentage, pharmacy source coverage, minimum direct source and next action.
+   - Blood: units fulfilled, fulfilment percentage, minimum donor sources, remaining units and donor prioritization.
+
+3. Emergency Healthcare Coordination
+   - Medicine: urgency + live location + expanded resource search, with direct transition to Emergency Requests for blood.
+   - Blood: urgency + request location + donor availability + recovery coordinated in one workflow.
+
+The medicine and blood features remain inside the existing MediAssist application; no separate app is required.
+
+Run:
+  npm install
+  npm run dev
+
+Then choose Continue in Demo Mode if you do not have the backend configured.

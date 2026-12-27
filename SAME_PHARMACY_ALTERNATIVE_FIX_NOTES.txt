@@ -1,0 +1,13 @@
+Same-Pharmacy Alternative Fix
+
+Updated src/pages/PharmacyFinder.tsx so that when a selected medicine is out of stock at an individual nearby pharmacy, MediAssist checks the same pharmacy for the generated same-composition alternative.
+
+Behavior:
+- Every nearby pharmacy remains visible for the selected medicine.
+- In-stock pharmacies show the requested medicine quantity.
+- Out-of-stock pharmacies show a "Same-pharmacy alternative" section.
+- If the alternative is in stock at that exact pharmacy, its quantity is shown.
+- If the alternative is also out of stock at that pharmacy, that is shown instead.
+- If the requested medicine is unavailable at every nearby pharmacy, the summary still explains the situation and points to same-pharmacy alternatives where available.
+
+Build note: dependency installation/build could not finish within the available execution time in the editing environment; the source change has been applied to the project.

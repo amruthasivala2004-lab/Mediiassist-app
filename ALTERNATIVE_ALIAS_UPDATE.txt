@@ -1,0 +1,5 @@
+ALTERNATIVE / BRAND ALIAS UPDATE
+
+The medicine search now recognizes additional common brand names represented by the demo catalogue, including Vomikind/Emeset/Zofran -> Ondansetron, Pantocid -> Pantoprazole, Omez/Omecip -> Omeprazole, Razo/Rabicip -> Rabeprazole, Domstal -> Domperidone, Electral/ORS -> Oral Rehydration Salts, Limcee -> Ascorbic Acid, Uprise -> Cholecalciferol, Shelcal -> Calcium Carbonate, Amaryl/Glimiprex -> Glimepiride, Januvia -> Sitagliptin, Amlong/Amlodac -> Amlodipine, Losar/Losar-H -> Losartan, Telmikind/Telma -> Telmisartan, Aten/Atenol -> Atenolol, Atorva/Lipitor -> Atorvastatin, Rosuvas/Crestor -> Rosuvastatin, Ecosprin -> Aspirin, Clopilet/Plavix -> Clopidogrel, Asthalin -> Salbutamol, Budecort -> Budesonide, Montair -> Montelukast, T-Bact -> Mupirocin, Candid -> Clotrimazole, and Voveran -> Diclofenac.
+
+These aliases are used for composition identification only. They are not substitution instructions. Exact strength, dosage form and suitability must be confirmed by a registered pharmacist/doctor.

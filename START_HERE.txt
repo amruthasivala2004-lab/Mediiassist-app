@@ -1,0 +1,30 @@
+MEDIASSIST - START HERE
+
+1. Extract the ZIP and open the project folder (the folder containing package.json) in VS Code.
+2. Open a terminal in the project root and run:
+      npm install
+3. Install the backend dependencies:
+      cd server
+      npm install
+      cd ..
+4. Optional: to connect your own MongoDB database, copy server/.env.example to server/.env and confirm MONGODB_URI, MEDICINE_DATABASE and MEDICINE_COLLECTION. The medicine database default is `drugblood` and collection default is `Medicines`.
+5. Start the frontend and backend together:
+      npm run dev
+6. Open the localhost URL printed by Vite (usually http://localhost:5173/).
+7. For the demo workflow, choose Continue in Demo Mode and allow browser location access.
+
+Main workflows to test:
+- Medicine search and medicine information
+- Nearby pharmacy search and map
+- Prescription scan and fulfilment planning
+- Blood donor search and blood requests
+- Healthcare Assistant: skin, eye, ear, period-related and general health queries
+- Healthcare Recovery and requirement tracker
+
+Important limitations:
+- OpenStreetMap provides mapped locations, not confirmed live pharmacy stock or opening status.
+- Sample pharmacy stock values are demo simulation data, not real pharmacy inventory.
+- Healthcare search cache is populated only after a successful live OpenStreetMap search. Cached results are labelled and should be verified before travel.
+- Google Maps fallback is an external search, not a verified MediAssist result.
+- Potential donor matches are not confirmed donors until a donor response is confirmed.
+- Medicine alternatives are informational; confirm exact strength/form/suitability with a qualified pharmacist or doctor.

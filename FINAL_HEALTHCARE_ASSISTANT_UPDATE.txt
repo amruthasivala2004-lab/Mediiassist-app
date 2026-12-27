@@ -1,0 +1,16 @@
+FINAL HEALTHCARE ASSISTANT UPDATE
+
+1. PCOD/PCOS natural-language routing
+- PCOD, PCOS, polycystic ovary disease and related wording now map to gynecological/endocrine routing.
+- Medicine matching expands PCOD/PCOS into relevant catalogue terms instead of allowing unrelated terms to drive the result.
+- The assistant is instructed not to invent or substitute unrelated medicines when catalogue matches are absent.
+
+2. Doctor display
+- Nearby doctor/healthcare results are displayed inside the chatbot conversation panel.
+- Medicine catalogue results remain in the right-side catalogue panel.
+- This creates a side-by-side experience on desktop and reduces unnecessary vertical scrolling.
+
+3. Real doctor limitation
+- The nearby search uses real OpenStreetMap-mapped hospitals, clinics and doctor practices.
+- It does not fabricate individual doctor names.
+- OpenStreetMap cannot guarantee that a named specialist is currently on duty or available.

@@ -1,0 +1,9 @@
+SPECIALTY HOSPITAL FALLBACK UPDATE
+
+1. Search nearby healthcare facilities within 12 km first.
+2. If specialty-tagged facilities are found within 12 km, show them under "Specialized facilities".
+3. If no specialty-tagged facility is found within 12 km, make a wider fallback search for specialty-tagged facilities and present them as facilities from the surrounding area.
+4. Always keep nearby general hospitals/clinics from the 12 km search under "Nearby hospitals and clinics that can treat your condition".
+5. Remove duplicate facility names between the two sections.
+6. Do not claim a general hospital is a specialist hospital when OpenStreetMap does not provide specialty information.
+7. If the wider specialist search also has no matching specialty information, the general nearby hospitals/clinics remain available.

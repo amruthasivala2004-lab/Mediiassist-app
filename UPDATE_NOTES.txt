@@ -1,0 +1,21 @@
+MediAssist update: fixed the "Failed to fetch" pharmacy lookup.
+
+What changed:
+- Browser no longer calls the OpenStreetMap Overpass API directly.
+- The MediAssist backend now proxies live pharmacy searches through /api/live-pharmacies.
+- The backend tries multiple Overpass servers if one is unavailable.
+- The pharmacy route does not require MongoDB or authentication.
+- Existing current-location, medicine, stock, alternative, donor, and Bengaluru features are preserved.
+- Alternative behavior remains: if the selected medicine has no stock nearby, show only a same-composition alternative that is actually in stock; do not show N/A or unrelated medicines.
+
+Run:
+1. cd project
+2. npm install
+3. cd server
+4. npm install
+5. cd ..
+6. npm run dev
+7. Open http://localhost:5173/
+8. Allow browser location access.
+
+Do not run npm start separately when using npm run dev.

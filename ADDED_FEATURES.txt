@@ -1,0 +1,26 @@
+MediAssist - Added features (previous functionality preserved)
+
+1. Medicine composition alternatives
+- When a selected medicine has no demo stock in the live nearby pharmacy results, the app shows a same-active-composition generic-equivalent option.
+- The UI explicitly asks the user to verify the exact strength and dosage form with a registered pharmacist/doctor before switching.
+- Existing database medicine_alternatives mappings are still used first when available.
+
+2. Bengaluru-wide donor view
+- Blood Donor Search now has two scopes: Near Me and All Bengaluru.
+- Near Me keeps the existing current-GPS donor matching and radius filters.
+- All Bengaluru adds a city-wide demo network of 50 synthetic donors distributed across Bengaluru areas and all blood groups.
+- Distances are measured from the user's current GPS location when available.
+- These 50 Bengaluru donor records are synthetic demo data, not real registered donors.
+
+3. Previous functionality remains
+- 50-medicine demo catalog
+- current-location pharmacy search using OpenStreetMap
+- pharmacy demo stock
+- current-location nearby donor search
+- demo mode and existing app flows
+
+
+Alternative medicine behavior (2026-08-25):
+- When the selected medicine has no stock at any nearby pharmacy, the app hides the unavailable original rows and shows only a same-active-composition generic alternative that has stock at nearby pharmacies.
+- Alternative demo stock is deterministic and shown only for the generated same-composition alternative; no unrelated medicine is presented.
+- Users are advised to confirm the exact strength, dosage form, and suitability with a pharmacist/doctor before switching.

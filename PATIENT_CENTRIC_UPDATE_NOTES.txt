@@ -1,0 +1,44 @@
+MediAssist - Patient-Centric Update
+===================================
+
+This release extends the existing project without removing the previous medicine,
+prescription, blood donor, emergency request, authentication, and notification workflows.
+
+Patient-focused updates:
+1. Medicine failure now shows a Patient Action Plan:
+   - identify why the normal route failed
+   - expand the pharmacy search
+   - review a same-composition option with pharmacist/doctor verification
+   - contact a pharmacy before travelling
+   - escalate urgent requirements through emergency coordination/requests
+
+2. Prescription fulfilment now includes a Patient Action Plan after optimization:
+   - tells the patient what was covered
+   - identifies missing medicines
+   - explains what to do next
+   - reminds the user to verify the original prescription and consult a pharmacist/doctor
+
+3. Emergency Healthcare Coordination now combines:
+   - urgency level
+   - patient location
+   - medicine-resource availability
+   - optional blood-group matching for potential donor resources
+   - expanded search radius
+   - Emergency Requests handoff
+   - emergency services (112) shortcut for India
+
+4. Pharmacy-service resilience:
+   - if the local pharmacy proxy/Overpass service is unreachable, the application falls
+     back to clearly labelled MediAssist Demo Pharmacy resources instead of breaking the
+     prescription optimization/medicine workflow.
+   - demo resources are explicitly labelled; demo stock must not be treated as real-time
+     pharmacy inventory.
+
+Safety wording:
+- MediAssist does not diagnose conditions.
+- OCR output must be checked against the original prescription.
+- Same-composition alternatives are informational matches only and should be confirmed
+  with a registered pharmacist or doctor before substitution.
+- OpenStreetMap pharmacy locations and demo stock do not guarantee real-time inventory.
+- Potential donor matches are not donor confirmations; donor responses are handled through
+  the Emergency Requests workflow.

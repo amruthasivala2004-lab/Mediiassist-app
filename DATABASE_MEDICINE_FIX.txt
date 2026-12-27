@@ -1,0 +1,15 @@
+MEDICINE DATABASE FIX
+
+The Find Medicines page now searches the actual MongoDB medicine dataset.
+It supports a dataset stored in the application's database or in another MongoDB database on the same server.
+
+Default collection: medicines
+Configured in server/.env for this project:
+MEDICINE_DATABASE=DrugBloodDB
+MEDICINE_COLLECTION=Medicines
+
+If that collection is empty, the server also searches other databases visible to the MongoDB user.
+
+If MEDICINE_DATABASE is blank, the server auto-detects an accessible database/collection containing Kaggle-style medicine records with fields such as name, substitute0, sideEffect0, use0, and Chemical Class.
+
+The search endpoint returns only one page at a time (maximum 100 records per request), so a 250K-record dataset is not loaded into the browser at once.

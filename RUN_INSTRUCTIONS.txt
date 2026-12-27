@@ -1,0 +1,23 @@
+MEDIASSIST - RUN INSTRUCTIONS (WINDOWS)
+
+1. Extract the ZIP.
+2. Open PowerShell in the project folder (the folder containing package.json).
+3. Install frontend dependencies:
+      npm install
+4. Install backend dependencies:
+      cd server
+      npm install
+      cd ..
+5. Optional MongoDB setup:
+   - Copy server/.env.example to server/.env.
+   - Set MONGODB_URI to your MongoDB connection string.
+   - Set MEDICINE_DATABASE to the database containing the medicine dataset (default: drugblood).
+   - Set MEDICINE_COLLECTION to the collection name (default: Medicines).
+   - Set a private JWT_SECRET.
+6. Start both parts:
+      npm run dev
+7. Open the localhost URL printed by Vite (usually http://localhost:5173/).
+8. Click Continue in Demo Mode if you want to test the demo workflow without a database.
+9. Allow browser location access for nearby services.
+
+The demo includes 50 catalogue medicines and demo donor resources. OpenStreetMap supplies pharmacy locations only. Pharmacy stock is simulated demo data and must not be treated as real stock. Nearby healthcare results depend on map coverage and external Overpass availability; previously retrieved results may be shown as cached and are labelled accordingly.

@@ -1,0 +1,10 @@
+Alternative medicine visibility fix
+
+Problem:
+When the selected medicine was unavailable, MedicineSearch only chose an alternative if at least one nearby pharmacy also had that alternative in stock. If the live pharmacy lookup returned no pharmacies, or none had stock, the alternative section displayed "No same-composition alternative" and the medicine itself was not shown.
+
+Fix:
+- Always select a valid same-composition alternative when the requested medicine is unavailable.
+- Show the alternative medicine card even if no nearby pharmacy currently has it in stock.
+- Show nearby pharmacy stock under the alternative when available.
+- Updated the explanatory text so it no longer incorrectly says the alternative is hidden unless it is in stock.

@@ -1,0 +1,30 @@
+MediAssist update
+
+1. Removed visible stock quantity numbers from the pharmacy/medicine UI.
+   Stock status can still be shown where the existing workflow needs it, but quantities are no longer displayed.
+
+2. Added Healthcare Assistant:
+   - Natural-language chat interface.
+   - Connects to the 250K medicine catalogue.
+   - Searches medicine names, uses, side effects, substitutes and therapeutic/class fields.
+   - Shows catalogue matches separately.
+   - Uses an AI API when OPENAI_API_KEY is configured.
+   - Falls back to a database-match response when no AI key is configured.
+   - Includes medical-safety wording: catalogue matches are not diagnoses or prescriptions.
+   - Added emergency-warning handling instructions to the AI system prompt.
+
+3. AI configuration:
+   server/.env:
+     OPENAI_API_KEY=your_key_here
+     OPENAI_MODEL=gpt-5.6-luna
+
+   Never put the API key in the React/Vite frontend.
+
+4. Start:
+   npm install
+   cd server
+   npm install
+   cd ..
+   npm run dev
+
+   The frontend and backend use the existing project ports/configuration.

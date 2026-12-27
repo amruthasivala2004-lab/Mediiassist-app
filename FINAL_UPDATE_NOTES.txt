@@ -1,0 +1,48 @@
+MediAssist - Patient-Centric Final Update
+
+This version combines the requested patient-focused updates into one Healthcare Recovery & Coordination area.
+
+1. Healthcare Resource Failure & Emergency Recovery
+- Failure analysis explains why a requirement could not be fulfilled.
+- Recovery ladder: nearby resource -> wider search -> known composition/equivalent -> coordination -> emergency escalation.
+- Unknown medicines do not claim live stock.
+- Medicine emergency coordination stays a medicine workflow and does not open the blood workflow.
+- Blood emergency remains a separate flow.
+
+2. Patient Action Plan
+- Unavailable/unknown medicine screens now provide a clear step-by-step action plan.
+- Actions include nearby pharmacy search, wider search, composition/equivalent review when known, pharmacy contact and medicine emergency coordination.
+
+3. Prescription-Level Fulfilment Optimization
+- Whole prescription is evaluated together.
+- Fulfilment percentage, covered medicines, missing medicines and pharmacy sources are shown.
+- Explicit One-trip plan / Minimum-visit plan wording is shown.
+- Pharmacy plan rows include directions and call buttons when data is available.
+- Patient Action Plan is shown for incomplete prescriptions.
+
+4. Blood Emergency Coordination
+- Blood requests show potential donor matches separately from donor responses.
+- Existing interested/declined/confirmed response statuses remain available.
+- Fulfilment and recovery information is shown for open requests.
+- Emergency coordination/recovery remains inside the blood workflow.
+
+5. Healthcare Requirement Tracker
+- A new Healthcare Recovery page tracks recent medicine, prescription and blood requirements locally on the device.
+- Statuses: In progress, Fulfilled, Unresolved.
+- Clear button removes local tracker entries.
+- Quick navigation buttons open Medicine Recovery, Prescription Planning, Blood Emergency and Nearby Resources.
+
+6. Resource confidence language
+- Nearby pharmacy location is not presented as proof of real-time medicine stock.
+- Demo resources are labelled.
+- Potential donor matches are not presented as confirmed donors.
+
+7. Alternative medicine handling
+- Known brand aliases are mapped to catalogue composition information where available.
+- Examples include Dolo -> Paracetamol and Vomikind -> Ondansetron.
+- Alternatives are informational only and include a pharmacist/doctor confirmation warning.
+- Unknown medicines without reliable composition data do not receive invented alternatives.
+
+Validation performed:
+- All 22 TS/TSX source files were transpile-checked for syntax; 0 syntax/transpile errors were reported.
+- Full npm dependency installation/build was not possible in the packaging environment because network dependency installation timed out. Run npm install on the target PC before testing.
