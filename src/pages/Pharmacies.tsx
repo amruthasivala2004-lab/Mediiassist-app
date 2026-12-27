@@ -28,7 +28,7 @@ export default function Pharmacies() {
       const [ph, st, med] = await Promise.all([
         supabase.from('pharmacies').select('*').eq('is_active', true).order('name'),
         supabase.from('pharmacy_stock').select('*'),
-        supabase.from('medicines').select('id, name'),
+        supabase.from('medicines').select('id, name, aliases, composition, strength, form, manufacturer, price, prescription_required, description'),
       ]);
       setPharmacies(ph.data ?? []);
       setStock(st.data ?? []);

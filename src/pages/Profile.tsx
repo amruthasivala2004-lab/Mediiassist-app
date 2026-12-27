@@ -22,7 +22,9 @@ export default function Profile() {
     last_donation_date: profile?.last_donation_date ?? '',
   });
 
-  if (!profile) return null;
+  const userId = profile?.user_id;
+
+  if (!profile || !userId) return null;
 
   async function save(e: FormEvent) {
     e.preventDefault();
@@ -40,7 +42,7 @@ export default function Profile() {
         last_donation_date: form.last_donation_date || null,
         updated_at: new Date().toISOString(),
       })
-      .eq('user_id', profile.user_id);
+      .eq('user_id', userId);
     await refreshProfile();
     setSaving(false);
     setMessage('Profile saved.');
@@ -54,7 +56,7 @@ export default function Profile() {
       await supabase
         .from('profiles')
         .update({ latitude: pos.lat, longitude: pos.lng })
-        .eq('user_id', profile.user_id);
+        .eq('user_id', userId);
       await refreshProfile();
       setMessage('Location saved — donor matching and pharmacy search now use it.');
     } catch (err) {

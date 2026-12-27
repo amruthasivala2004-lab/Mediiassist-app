@@ -45,8 +45,9 @@ export function matchDonors(
         : 'any') as DonorMatch['compatibility'],
     }))
     .filter((m) => m.compatibility !== 'any')
+    .map((m) => ({ ...m, compatibility: m.compatibility as 'exact' | 'compatible' }))
     .sort((a, b) => {
-      const rank = { exact: 0, compatible: 1 } as const;
+      const rank: Record<'exact' | 'compatible', number> = { exact: 0, compatible: 1 };
       if (rank[a.compatibility] !== rank[b.compatibility]) {
         return rank[a.compatibility] - rank[b.compatibility];
       }
